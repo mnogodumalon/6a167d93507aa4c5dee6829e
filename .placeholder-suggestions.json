@@ -1,0 +1,47 @@
+{
+  "ProjekteDialog.tsx": {
+    "projektname": "z. B. Badezimmerumbau Mustercenter",
+    "beschreibung": "Umfang, Anforderungen, Besonderheiten...",
+    "strasse": "z. B. Hauptstraße",
+    "hausnummer": "z. B. 42A",
+    "plz": "z. B. 10115",
+    "ort": "z. B. Berlin",
+    "startdatum": "Wann startet das Projekt?",
+    "enddatum": "Geplantes Enddatum?",
+    "budget": "z. B. 5000",
+    "status": "Wähle einen Projektstatus",
+    "notizen": "Besondere Vorkehrungen, Zugangsbestimmungen, Wünsche..."
+  },
+  "MitarbeiterDialog.tsx": {
+    "vorname": "z. B. Max",
+    "nachname": "z. B. Müller",
+    "telefon": "z. B. +49 30 1234567",
+    "email": "z. B. max@example.com",
+    "rolle": "Wähle eine Rolle",
+    "verfuegbar": "Ist der Mitarbeiter derzeit verfügbar?",
+    "notizen_mitarbeiter": "Qualifikationen, Besonderheiten, Verfügbarkeit..."
+  },
+  "MaterialienDialog.tsx": {
+    "materialname": "z. B. Weiße Wandfarbe matt 5L",
+    "kategorie": "Wähle eine Kategorie",
+    "einheit": "Wähle eine Einheit",
+    "preis_pro_einheit": "z. B. 24,99",
+    "lieferant": "z. B. Baumarkt Müller",
+    "lieferant_kontakt": "z. B. +49 30 9876543",
+    "notizen_material": "Hersteller, Artikelnummer, Verfügbarkeit, Besonderheiten..."
+  },
+  "AufgabenDialog.tsx": {
+    "aufgabentitel": "z. B. Wände tapezieren Wohnzimmer",
+    "aufgabe_beschreibung": "Scope, Anforderungen, Metriken, Besonderheiten...",
+    "prioritaet": "Wie dringend ist diese Aufgabe?",
+    "aufgabe_status": "Wähle einen Status",
+    "aufgabe_startdatum": "Wann startet die Aufgabe?",
+    "faelligkeitsdatum": "Bis wann muss es fertig sein?",
+    "geschaetzte_stunden": "z. B. 8",
+    "tatsaechliche_stunden": "z. B. 7,5",
+    "projekt": "Welches Projekt?",
+    "mitarbeiter": "Welche Mitarbeiter?",
+    "materialien": "Welche Materialien?",
+    "aufgabe_notizen": "Besonderheiten, Abhängigkeiten, Blockers..."
+  }
+}

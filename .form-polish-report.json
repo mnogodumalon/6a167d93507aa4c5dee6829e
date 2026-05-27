@@ -1,0 +1,28 @@
+{
+  "entities": {
+    "Projekte": {
+      "placeholders_set": 11,
+      "defaults_keys": ["startdatum", "enddatum", "status"],
+      "computed_keys": ["_projekt_dauer_tage"],
+      "reason": "Datumpaar Start/Ende → Dauer-Berechnung. Status mit Standardwert 'Planung'. Budget ist reine Stammdaten ohne Multiplikation."
+    },
+    "Mitarbeiter": {
+      "placeholders_set": 7,
+      "defaults_keys": ["verfuegbar"],
+      "computed_keys": [],
+      "reason": "Reine Stammdaten-Entity (Adressbuch), keine Beziehungen zu Preisen oder Zeiträumen berechenbar"
+    },
+    "Materialien": {
+      "placeholders_set": 7,
+      "defaults_keys": [],
+      "computed_keys": [],
+      "reason": "Katalog-Entity mit Einzelpreisen, aber keine Mengenfelder im selben Form → keine Multiplikation möglich. Menge wird nur in Aufgaben bestimmt."
+    },
+    "Aufgaben": {
+      "placeholders_set": 12,
+      "defaults_keys": ["aufgabe_startdatum", "faelligkeitsdatum", "aufgabe_status", "geschaetzte_stunden"],
+      "computed_keys": ["_aufgaben_dauer_tage", "materialkosten_summe"],
+      "reason": "Datumpaar Start/Fälligkeitsdatum → Dauer. Multipleapplookup Materialien mit Preis-Target → Summe über Materialen-Preis via ctx.sumOver(). Status mit Default 'Offen'."
+    }
+  }
+}

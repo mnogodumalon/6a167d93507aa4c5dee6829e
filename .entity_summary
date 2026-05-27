@@ -1,0 +1,7 @@
+- Projekte (projekte): projektname[string/text], beschreibung[string/textarea], strasse[string/text], hausnummer[string/text], plz[string/text], ort[string/text], startdatum[date/date], enddatum[date/date], budget[number], status[lookup/select], notizen[string/textarea]
+- Mitarbeiter (mitarbeiter): vorname[string/text], nachname[string/text], telefon[string/tel], email[string/email], rolle[lookup/select], verfuegbar[bool], notizen_mitarbeiter[string/textarea]
+- Materialien (materialien): materialname[string/text], kategorie[lookup/select], einheit[lookup/select], preis_pro_einheit[number], lieferant[string/text], lieferant_kontakt[string/tel], notizen_material[string/textarea]
+- Aufgaben (aufgaben): aufgabentitel[string/text], aufgabe_beschreibung[string/textarea], prioritaet[lookup/radio], aufgabe_status[lookup/select], aufgabe_startdatum[date/date], faelligkeitsdatum[date/date], geschaetzte_stunden[number], tatsaechliche_stunden[number], projekt[applookup/select], mitarbeiter[multipleapplookup/select], materialien[multipleapplookup/select], aufgabe_notizen[string/textarea]
+  → projekt links to app_id 6a167d7163e2f35f57e1bea3
+  → mitarbeiter links to app_id 6a167d749921c57492375644
+  → materialien links to app_id 6a167d74934698e328eb8845

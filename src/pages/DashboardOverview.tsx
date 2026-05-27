@@ -19,6 +19,7 @@ import {
   IconPlus, IconPencil, IconTrash, IconBuilding,
   IconUsers, IconPackage, IconListCheck,
   IconCalendar, IconClock, IconChevronDown, IconChevronUp,
+  IconClipboardList, IconCircleCheck, IconChevronRight,
 } from '@tabler/icons-react';
 
 const APPGROUP_ID = '6a167d93507aa4c5dee6829e';
@@ -145,6 +146,36 @@ export default function DashboardOverview() {
 
   return (
     <div className="space-y-6">
+      {/* Workflow Navigation */}
+      <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
+        <a
+          href="#/intents/aufgabe-planen"
+          className="bg-card border border-border border-l-4 border-l-primary rounded-xl p-4 shadow-sm hover:shadow-md transition-shadow flex items-center gap-3 min-w-0"
+        >
+          <div className="w-10 h-10 rounded-lg bg-primary/10 flex items-center justify-center shrink-0">
+            <IconClipboardList size={20} className="text-primary" stroke={1.5} />
+          </div>
+          <div className="flex-1 min-w-0">
+            <p className="font-semibold text-sm text-foreground truncate">Aufgabe planen & zuweisen</p>
+            <p className="text-xs text-muted-foreground truncate">Projekt wählen, Aufgabe anlegen, Team & Materialien zuweisen</p>
+          </div>
+          <IconChevronRight size={16} className="text-muted-foreground shrink-0" stroke={1.5} />
+        </a>
+        <a
+          href="#/intents/projekt-abschliessen"
+          className="bg-card border border-border border-l-4 border-l-primary rounded-xl p-4 shadow-sm hover:shadow-md transition-shadow flex items-center gap-3 min-w-0"
+        >
+          <div className="w-10 h-10 rounded-lg bg-primary/10 flex items-center justify-center shrink-0">
+            <IconCircleCheck size={20} className="text-primary" stroke={1.5} />
+          </div>
+          <div className="flex-1 min-w-0">
+            <p className="font-semibold text-sm text-foreground truncate">Projekt abschließen</p>
+            <p className="text-xs text-muted-foreground truncate">Aufgaben prüfen, Ist-Stunden erfassen, Projekt als abgeschlossen markieren</p>
+          </div>
+          <IconChevronRight size={16} className="text-muted-foreground shrink-0" stroke={1.5} />
+        </a>
+      </div>
+
       {/* Header */}
       <div className="flex flex-wrap items-center justify-between gap-3">
         <div>
